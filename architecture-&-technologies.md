@@ -1,4 +1,4 @@
-# Architecture and Technologies
+# Architecture & Technologies
 
 * JavaScript for game logic
 * Foo.js with HTML5 Baz for effects rendering
