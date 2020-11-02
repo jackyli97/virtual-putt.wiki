@@ -4,5 +4,6 @@ Welcome to the Virtual Putt wiki!
 
 [Virtual Putt Live](#)
 
-* [MVP List](https://github.com/jackyli97/ruby_cube/wiki/mvp-list)
-* [Wireframe](https://github.com/jackyli97/ruby_cube/wiki/wireframe)
+* [Functionality & MVP](https://github.com/jackyli97/virtual-putt/wiki/functionality-&-mvp)
+* [Architecture & technologies](https://github.com/jackyli97/virtual-putt/wiki/architecture-&-technologies)
+* [Wireframe](https://github.com/jackyli97/virtual-putt/wiki/wireframe)
