@@ -5,5 +5,5 @@ Welcome to the Virtual Putt wiki!
 [Virtual Putt Live](#)
 
 * [Functionality & MVP](https://github.com/jackyli97/virtual-putt/wiki/functionality-&-mvp)
-* [Architecture & technologies](https://github.com/jackyli97/virtual-putt/wiki/architecture-&-technologies)
+* [Architecture & Technologies](https://github.com/jackyli97/virtual-putt/wiki/architecture-&-technologies)
 * [Wireframe](https://github.com/jackyli97/virtual-putt/wiki/wireframe)
